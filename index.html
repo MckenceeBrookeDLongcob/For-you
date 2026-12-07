@@ -1,609 +1,1008 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Happy 10th Monthiversary, My Love! ✨💖</title>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Dancing+Script:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- FontAwesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        rose: {
-                            50: '#fff1f2',
-                            100: '#ffe4e6',
-                            200: '#fecdd3',
-                            300: '#fda4af',
-                            400: '#fb7185',
-                            500: '#f43f5e',
-                            600: '#e11d48',
-                            700: '#be123c',
-                            800: '#9f1239',
-                            900: '#881337',
-                            950: '#4c0519',
-                        },
-                        champagne: {
-                            100: '#fdfbf7',
-                            200: '#f7f0e3',
-                            300: '#eee0ca',
-                            400: '#e1caaa',
-                            500: '#d4b28c',
-                        }
-                    },
-                    fontFamily: {
-                        cormorant: ['"Cormorant Garamond"', 'serif'],
-                        handwriting: ['"Dancing Script"', 'cursive'],
-                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-                    },
-                    keyframes: {
-                        floatOrb: {
-                            '0%, 100%': { transform: 'translate(0px, 0px) scale(1)' },
-                            '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
-                            '66%': { transform: 'translate(-20px, 20px) scale(0.95)' }
-                        },
-                        shimmer: {
-                            '0%': { backgroundPosition: '-200% 0' },
-                            '100%': { backgroundPosition: '200% 0' }
-                        },
-                        waxPulse: {
-                            '0%, 100%': { transform: 'scale(1)', boxShadow: '0 0 15px rgba(225, 29, 72, 0.4)' },
-                            '50%': { transform: 'scale(1.08)', boxShadow: '0 0 25px rgba(225, 29, 72, 0.7)' }
-                        }
-                    },
-                    animation: {
-                        floatOrb1: 'floatOrb 18s ease-in-out infinite',
-                        floatOrb2: 'floatOrb 22s ease-in-out infinite reverse',
-                        shimmer: 'shimmer 3s linear infinite',
-                        waxPulse: 'waxPulse 2.5s ease-in-out infinite',
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        /* Modern Glassmorphic Styles */
-        .glass-panel {
-            background: rgba(255, 255, 255, 0.65);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid rgba(255, 255, 255, 0.7);
-            box-shadow: 0 16px 40px -12px rgba(159, 18, 57, 0.08);
-        }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy 11th Monthsary, Baby Iris ♡</title>
 
-        .glass-panel-dark {
-            background: rgba(76, 5, 25, 0.88);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid rgba(251, 113, 133, 0.25);
-            box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.3);
-        }
+  <!-- Google Fonts: Romantic Script, Editorial Serif & Clean Modern Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
 
-        .glass-nav {
-            background: rgba(255, 241, 242, 0.75);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
-            border-bottom: 1px solid rgba(253, 164, 175, 0.3);
-        }
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            blush: {
+              50: '#fdf2f6',
+              100: '#fce7f0',
+              200: '#f7cfe0',
+              400: '#e890b3',
+              500: '#d86492',
+              700: '#9e3862',
+            },
+            cream: {
+              50: '#fffbf7',
+              100: '#fef7ef',
+            },
+            lavender: {
+              100: '#f2ebff',
+              200: '#e4d6fc',
+              300: '#c5aef6',
+              500: '#a874e8',
+              800: '#4a2e6b',
+              900: '#2b1842',
+            },
+            plum: {
+              900: '#3f2839',
+              700: '#6b4e63',
+            },
+          },
+          fontFamily: {
+            script: ['"Great Vibes"', 'cursive'],
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            glow: '0 12px 36px -8px rgba(216, 100, 146, 0.28)',
+            lavenderGlow: '0 12px 36px -8px rgba(168, 116, 232, 0.25)',
+            soft: '0 10px 30px -10px rgba(63, 40, 57, 0.1)',
+            stationery: '0 22px 55px -15px rgba(63, 40, 57, 0.16)',
+          },
+        },
+      },
+    };
+  </script>
 
-        /* Perspective & 3D Flip Card Styles */
-        .perspective-1000 {
-            perspective: 1000px;
-        }
+  <style>
+    /* ==========================================================================
+       DESIGN SYSTEM & GPU-COMPOSITED ANIMATIONS
+       Strictly uses transform & opacity for silky 60/120fps performance
+       ========================================================================== */
+    :root {
+      --bg-pastel: linear-gradient(155deg, #fffbf7 0%, #fdf2f6 38%, #f2ebff 78%, #fce7f0 100%);
+    }
 
-        .transform-style-3d {
-            transform-style: preserve-3d;
-            transition: transform 0.7s cubic-bezier(0.34, 1.56, 0.64, 1);
-        }
+    body {
+      background: var(--bg-pastel);
+      color: #3f2839;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+    }
 
-        .backface-hidden {
-            backface-visibility: hidden;
-            -webkit-backface-visibility: hidden;
-        }
+    /* Dreamy slow-shifting background for landing overlay */
+    .landing-gradient {
+      background: linear-gradient(-45deg, #fdf2f6, #fffbf7, #f2ebff, #fce7f0);
+      background-size: 300% 300%;
+      animation: pastelShift 16s ease infinite;
+    }
 
-        .rotate-y-180 {
-            transform: rotateY(180deg);
-        }
+    @keyframes pastelShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
 
-        /* Subtle mesh background noise */
-        .bg-mesh-gradient {
-            background-color: #fff1f2;
-            background-image: 
-                radial-gradient(at 10% 10%, rgba(253, 164, 175, 0.45) 0px, transparent 50%),
-                radial-gradient(at 90% 20%, rgba(251, 113, 133, 0.3) 0px, transparent 50%),
-                radial-gradient(at 50% 80%, rgba(255, 228, 230, 0.6) 0px, transparent 50%),
-                radial-gradient(at 80% 90%, rgba(244, 63, 94, 0.25) 0px, transparent 50%);
-        }
+    /* Glassmorphism surfaces */
+    .glass-surface {
+      background: rgba(255, 255, 255, 0.74);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+    }
 
-        /* Custom Scrollbar */
-        ::-webkit-scrollbar {
-            width: 6px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #fff1f2;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #fda4af;
-            border-radius: 9999px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #f43f5e;
-        }
+    /* Warm cream textured stationery for the handwritten love letter */
+    .cream-stationery {
+      background-color: #fffbf7;
+      background-image:
+        radial-gradient(rgba(216, 100, 146, 0.045) 1px, transparent 0),
+        linear-gradient(180deg, #fffbf7 0%, #fef7ef 100%);
+      background-size: 22px 22px, 100% 100%;
+    }
 
-        #bgCanvas, #heartShowerCanvas {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            pointer-events: none;
-        }
-        #bgCanvas { z-index: 1; }
-        #heartShowerCanvas { z-index: 50; }
-    </style>
+    /* Gentle floating & heartbeat animations */
+    @keyframes softFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+
+    .animate-soft-float {
+      animation: softFloat 4.2s ease-in-out infinite;
+    }
+
+    @keyframes gentlePulse {
+      0%, 100% { transform: scale(1); }
+      18% { transform: scale(1.12); }
+      34% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+    }
+
+    .animate-heart-pulse {
+      animation: gentlePulse 2.8s ease-in-out infinite;
+    }
+
+    /* Scroll entrance reveal */
+    .reveal-block {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-block.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Interactive Wax Seal Unfolding Letter Transition */
+    .letter-body-wrapper {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: 0;
+      transition: grid-template-rows 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+                  opacity 0.75s ease 0.15s;
+    }
+
+    .letter-body-wrapper.is-unsealed {
+      grid-template-rows: 1fr;
+      opacity: 1;
+    }
+
+    .letter-body-inner {
+      overflow: hidden;
+    }
+
+    /* 3D Flip / Bloom Heart Cards */
+    .heart-flip-card {
+      perspective: 1100px;
+      cursor: pointer;
+    }
+
+    .heart-flip-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.7s cubic-bezier(0.23, 1, 0.32, 1);
+      transform-style: preserve-3d;
+    }
+
+    .heart-flip-card.is-opened .heart-flip-inner {
+      transform: rotateY(180deg);
+    }
+
+    .heart-face {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+
+    .heart-back {
+      transform: rotateY(180deg);
+    }
+
+    /* Dreamy Twilight Sunset & Starry Night Transition for "Someday, Baby ♡" */
+    .twilight-horizon {
+      background: linear-gradient(
+        180deg,
+        #f2ebff 0%,
+        #f7cfe0 14%,
+        #c5aef6 30%,
+        #4a2e6b 58%,
+        #2b1842 100%
+      );
+    }
+
+    @keyframes starTwinkle {
+      0%, 100% { opacity: 0.25; transform: scale(0.85); }
+      50% { opacity: 1; transform: scale(1.25); }
+    }
+
+    .twinkle-star {
+      animation: starTwinkle var(--dur, 3.6s) ease-in-out infinite;
+      animation-delay: var(--del, 0s);
+    }
+
+    /* Gentle Shooting Star */
+    @keyframes shootingStar {
+      0% {
+        transform: translate3d(-120px, -60px, 0) rotate(24deg) scaleX(0.4);
+        opacity: 0;
+      }
+      12% {
+        opacity: 0.95;
+      }
+      35% {
+        transform: translate3d(420px, 180px, 0) rotate(24deg) scaleX(1);
+        opacity: 0;
+      }
+      100% {
+        transform: translate3d(420px, 180px, 0) rotate(24deg) scaleX(1);
+        opacity: 0;
+      }
+    }
+
+    .shooting-star {
+      position: absolute;
+      top: 22%;
+      left: 12%;
+      width: 110px;
+      height: 2px;
+      background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 251, 247, 0.95));
+      border-radius: 9999px;
+      filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.8));
+      animation: shootingStar 9s ease-in-out infinite;
+      animation-delay: 2.5s;
+      pointer-events: none;
+    }
+
+    /* Shimmering tactile finale button */
+    @keyframes shimmerSweep {
+      0% { transform: translateX(-120%) skewX(-20deg); }
+      100% { transform: translateX(240%) skewX(-20deg); }
+    }
+
+    .btn-shimmer::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 45%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.42), transparent);
+      animation: shimmerSweep 3.4s ease-in-out infinite;
+    }
+
+    /* Respect reduced motion preferences */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
 </head>
-<body class="bg-mesh-gradient text-gray-800 font-sans min-h-screen relative overflow-x-hidden select-none">
+<body class="antialiased selection:bg-blush-200 selection:text-plum-900">
 
-    <!-- Canvas Animation Backgrounds -->
-    <canvas id="bgCanvas"></canvas>
-    <canvas id="heartShowerCanvas"></canvas>
+  <!-- ==========================================================================
+       LIGHTWEIGHT GPU-FRIENDLY FLOATING HEARTS & SPARKLES CANVAS
+       ========================================================================== -->
+  <canvas
+    id="ambientCanvas"
+    class="fixed inset-0 pointer-events-none z-20 w-full h-full"
+    aria-hidden="true"
+  ></canvas>
 
-    <!-- Glowing Ambient Light Orbs -->
-    <div class="fixed top-12 left-[-100px] w-96 h-96 bg-pink-300/40 rounded-full blur-3xl pointer-events-none animate-floatOrb1 z-0"></div>
-    <div class="fixed bottom-20 right-[-100px] w-[30rem] h-[30rem] bg-rose-400/30 rounded-full blur-3xl pointer-events-none animate-floatOrb2 z-0"></div>
+  <!-- ==========================================================================
+       VISIBLE USER-CONTROLLED MUSIC PILL (Top-Right Corner)
+       Never auto-plays; plays warm soothing Web Audio music-box chords on click
+       ========================================================================== -->
+  <div class="fixed top-4 right-4 sm:top-5 sm:right-6 z-50">
+    <button
+      id="musicPillBtn"
+      type="button"
+      aria-pressed="false"
+      aria-label="Toggle gentle background melody"
+      class="glass-surface shadow-soft hover:shadow-glow px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-plum-900 border border-blush-200/80 hover:bg-white/95 active:scale-95 transition-all flex items-center gap-2 cursor-pointer"
+    >
+      <span id="musicIndicatorDot" class="w-2 h-2 rounded-full bg-blush-400 transition-colors"></span>
+      <span id="musicPillText">Soft Melody ♪</span>
+    </button>
+  </div>
 
-    <!-- STICKY FLOATING NAVBAR -->
-    <header class="fixed top-0 left-0 right-0 z-40 px-4 py-3 glass-nav transition-all duration-300">
-        <div class="max-w-5xl mx-auto flex items-center justify-between">
-            <a href="#" class="flex items-center space-x-2">
-                <div class="w-8 h-8 rounded-full bg-gradient-to-tr from-rose-600 to-pink-400 flex items-center justify-center text-white shadow-md">
-                    <i class="fa-solid fa-heart text-xs animate-pulse"></i>
-                </div>
-                <span class="font-cormorant font-bold text-lg text-rose-950 tracking-wider">M & K</span>
-            </a>
+  <!-- ==========================================================================
+       1. ROMANTIC LANDING PAGE (Full-Screen Opening Gift Overlay)
+       ========================================================================== -->
+  <section
+    id="landingOverlay"
+    class="fixed inset-0 z-40 landing-gradient flex items-center justify-center px-5 py-8 transition-all duration-1000 ease-out"
+  >
+    <!-- Soft Pastel Radial Glows -->
+    <div class="absolute top-1/4 left-1/5 w-64 h-64 rounded-full bg-blush-200/45 blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-1/4 right-1/5 w-72 h-72 rounded-full bg-lavender-200/55 blur-3xl pointer-events-none"></div>
 
-            <!-- Navigation Links -->
-            <nav class="hidden sm:flex items-center space-x-6 text-xs font-semibold uppercase tracking-wider text-rose-900/80">
-                <a href="#letterSection" class="hover:text-rose-600 transition-colors">Letter</a>
-                <a href="#reasonsSection" class="hover:text-rose-600 transition-colors">10 Reasons</a>
-                <a href="#generatorSection" class="hover:text-rose-600 transition-colors">Love Jar</a>
-            </nav>
+    <!-- Centered Glassmorphic Gift Card -->
+    <div class="relative z-10 max-w-lg w-full glass-surface rounded-3xl p-8 sm:p-11 text-center shadow-glow border border-white">
+      <!-- Floating Heart Emblem -->
+      <div class="animate-soft-float mx-auto mb-5 w-16 h-16 rounded-full bg-gradient-to-br from-blush-50 to-lavender-100 border border-blush-200 flex items-center justify-center shadow-soft">
+        <svg class="w-8 h-8 text-blush-500 animate-heart-pulse" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+      </div>
 
-            <!-- Audio Player Bar -->
-            <div class="flex items-center space-x-3 bg-white/60 border border-rose-200/80 rounded-full px-3 py-1.5 shadow-sm">
-                <div id="musicDisc" class="w-6 h-6 rounded-full bg-rose-500 text-white flex items-center justify-center text-[10px]">
-                    <i class="fa-solid fa-music"></i>
-                </div>
-                <div class="hidden sm:block">
-                    <p class="text-[11px] font-semibold text-rose-900 leading-none">Our Melody</p>
-                </div>
-                <div id="soundBars" class="flex items-end space-x-0.5 h-3 opacity-40">
-                    <span class="w-0.5 bg-rose-500 h-1.5 animate-bounce"></span>
-                    <span class="w-0.5 bg-rose-500 h-3 animate-bounce delay-75"></span>
-                    <span class="w-0.5 bg-rose-500 h-2 animate-bounce delay-150"></span>
-                </div>
-                <button id="toggleMusicBtn" onclick="toggleAudio()" class="w-6 h-6 rounded-full bg-rose-100 hover:bg-rose-200 text-rose-600 flex items-center justify-center text-xs transition-colors">
-                    <i id="musicIcon" class="fa-solid fa-play"></i>
-                </button>
-            </div>
-        </div>
+      <!-- Small Eyebrow Tag -->
+      <p class="inline-block text-xs sm:text-sm font-semibold tracking-[0.18em] uppercase text-blush-500 bg-blush-50/90 px-4 py-1 rounded-full border border-blush-200/70 mb-4">
+        11 Months of Us ♡
+      </p>
+
+      <!-- Main Headline in Elegant Script -->
+      <h1 class="font-script text-5xl sm:text-6xl text-plum-900 leading-[1.12] mb-4">
+        Happy 11th Monthsary, Baby! ♡
+      </h1>
+
+      <!-- Subtitle -->
+      <p class="font-serif italic text-xl sm:text-2xl text-plum-700 leading-relaxed max-w-md mx-auto mb-8">
+        11 months of loving you, choosing you, and growing together.
+      </p>
+
+      <!-- Primary Glowing Button -->
+      <button
+        id="openGiftBtn"
+        type="button"
+        class="group relative overflow-hidden btn-shimmer inline-flex items-center justify-center gap-2.5 w-full sm:w-auto px-8 py-4 rounded-full bg-gradient-to-r from-blush-500 to-lavender-500 text-white font-semibold text-base sm:text-lg shadow-glow hover:scale-[1.03] active:scale-95 transition-all duration-300 cursor-pointer"
+      >
+        <span>Open Your Gift, Baby ♡</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       MAIN ROMANTIC EXPERIENCE (Revealed smoothly when gift is opened)
+       ========================================================================== -->
+  <main id="mainExperience" class="relative z-10 opacity-0 transition-opacity duration-1000">
+
+    <!-- Delicate Intro Header -->
+    <header class="pt-16 pb-6 sm:pt-20 sm:pb-10 px-5 text-center max-w-2xl mx-auto">
+      <p class="text-xs font-semibold uppercase tracking-[0.22em] text-blush-500 mb-2">
+        For My Favorite Person, Iris
+      </p>
+      <h2 class="font-script text-4xl sm:text-5xl text-plum-900">
+        Eleven Months With You ♡
+      </h2>
+      <p class="text-xs sm:text-sm text-plum-700 mt-2.5 max-w-md mx-auto leading-relaxed">
+        No matter how many miles are between us right now, you are always my home. Take your time reading every part of this, baby kooo.
+      </p>
     </header>
 
-    <!-- HERO SECTION -->
-    <section class="min-h-screen flex flex-col justify-center items-center text-center px-4 relative pt-24 pb-16 z-10">
-        <!-- High-end Badge -->
-        <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full glass-panel text-rose-700 text-xs sm:text-sm font-medium tracking-wide mb-6 shadow-sm">
-            <span class="w-2 h-2 rounded-full bg-rose-500 animate-ping"></span>
-            <span>Happy 10th Monthiversary</span>
-            <i class="fa-solid fa-sparkles text-rose-400"></i>
+    <!-- ==========================================================================
+         2. PERSONAL LOVE LETTER SECTION (Interactive Wax Seal Stationery)
+         ========================================================================== -->
+    <section id="love-letter-section" class="reveal-block py-8 sm:py-12 px-4 sm:px-6 max-w-3xl mx-auto">
+      <div class="cream-stationery rounded-3xl shadow-stationery border-2 border-blush-200/80 p-6 sm:p-10 md:p-12 relative overflow-hidden">
+        <!-- Delicate Rose-Gold Inner Frame Accent -->
+        <div class="absolute inset-2.5 sm:inset-3.5 rounded-2xl border border-blush-400/25 pointer-events-none"></div>
+
+        <!-- Envelope Top Header & Interactive Wax Seal -->
+        <div class="relative z-10 flex flex-col items-center text-center py-4">
+          <span class="text-xs uppercase tracking-[0.2em] text-plum-700/80 font-medium mb-2">
+            A Handwritten Note From My Heart
+          </span>
+
+          <h3 class="font-script text-3xl sm:text-4xl text-plum-900 mb-5">
+            To My Dearest Baby Iris
+          </h3>
+
+          <!-- Interactive Rose-Pink Wax Seal Stamp -->
+          <button
+            id="waxSealBtn"
+            type="button"
+            aria-expanded="false"
+            aria-controls="letterContent"
+            class="group relative flex flex-col items-center focus:outline-none cursor-pointer"
+          >
+            <div
+              id="waxSealStamp"
+              class="w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-gradient-to-br from-blush-400 via-blush-500 to-blush-700 text-cream-50 shadow-glow border-4 border-blush-200/80 flex flex-col items-center justify-center group-hover:scale-105 group-active:scale-95 transition-all duration-300"
+            >
+              <span class="font-script text-2xl sm:text-3xl leading-none drop-shadow-sm">For Iris ♡</span>
+              <span class="text-[10px] uppercase tracking-widest text-blush-100 mt-1">11th Month</span>
+            </div>
+
+            <span
+              id="waxSealHint"
+              class="mt-3.5 inline-flex items-center gap-1.5 text-xs sm:text-sm font-medium text-blush-500 bg-blush-50 px-4 py-1.5 rounded-full border border-blush-200/80 group-hover:bg-blush-100 transition-colors"
+            >
+              Tap the wax seal to open your letter, Baby ♡
+            </span>
+          </button>
         </div>
 
-        <h1 class="font-cormorant text-5xl sm:text-7xl md:text-8xl font-bold text-rose-950 leading-tight mb-4 max-w-4xl tracking-tight">
-            Ten Months of Pure Magic, <br>
-            <span class="font-handwriting text-6xl sm:text-8xl md:text-9xl text-transparent bg-clip-text bg-gradient-to-r from-rose-600 via-pink-500 to-rose-700 block mt-2 font-normal">
-                Forever With You 💖
-            </span>
-        </h1>
+        <!-- Unfolding Handwritten Taglish Love Letter -->
+        <div id="letterContent" class="letter-body-wrapper relative z-10">
+          <div class="letter-body-inner">
+            <div class="pt-7 mt-5 border-t border-blush-200/80 font-serif text-lg sm:text-[21px] text-plum-900 space-y-5 leading-[1.8]">
+              <p class="font-semibold text-xl sm:text-2xl text-blush-700">
+                Happy 11th Monthsary, baby kooo! ♡
+              </p>
 
-        <p class="text-rose-900/80 text-sm sm:text-base md:text-lg max-w-md sm:max-w-xl mb-10 leading-relaxed font-light">
-            Every second spent loving you feels like a beautiful dream I never want to wake up from. Here is to our benchmark 10th month together.
+              <p>
+                Eleven months na tayo today, and honestly, every time I stop and think about it, napapangiti na lang ako sa sobrang gratitude. Thank you so much for your endless patience with me, for your understanding even on days when things get busy or overwhelming, and for the gentle way you love and care for me every single day. Hindi ko man palaging nasasabi nang buo, pero ramdam na ramdam ko lahat ng effort at pagmamahal mo.
+              </p>
+
+              <p>
+                I am genuinely so grateful to have you in my life, Iris. Sobrang proud ako sa atin and sa lahat ng napagdaanan at nalampasan natin over the past 11 months. Being in a long-distance relationship isn’t always easy—may mga araw na sobrang nakaka-miss, may mga oras na gusto na lang kitang yakapin agad imbes na hanggang call o chat lang. Pero kahit mahirap minsan yung distance, what makes me love you even more is how we never give up on us. We still keep choosing each other every single day.
+              </p>
+
+              <p>
+                Gusto ko lang i-reassure sa’yo today na nandito lang ako palagi para sa’yo. Through your happiest days, your quiet days, and even on your hardest days, kakampi mo ako. I will always be here to support you, cheer for your dreams, listen to everything you want to share, and love you with all my heart.
+              </p>
+
+              <p>
+                Sobrang excited na ako sa future natin, <span class="italic font-semibold text-blush-700">baby kooo</span>. <span class="italic">Sana marami pa tayong months and years</span> na pagsasamahan—<span class="italic">hanggang sa dumating yung time na magkasama na tayo</span> nang wala nang distance sa pagitan natin. Thank you for being my peace, my happiness, and my home.
+              </p>
+
+              <div class="pt-4">
+                <p class="italic text-plum-700">
+                  I love you so much, my love. Always yours,
+                </p>
+                <p class="font-script text-3xl sm:text-4xl text-blush-700 mt-1">
+                  Your Baby ♡
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         3. REASONS WHY I LOVE YOU SECTION (7 Interactive Heart Flip Cards)
+         ========================================================================== -->
+    <section id="reasons-section" class="reveal-block py-14 sm:py-20 px-4 sm:px-6 max-w-5xl mx-auto">
+      <div class="text-center mb-8">
+        <h2 class="font-script text-4xl sm:text-5xl text-plum-900 leading-tight">
+          Reasons Why I Keep Falling in Love With You, Baby ♡
+        </h2>
+        <p class="text-xs sm:text-sm text-plum-700 max-w-md mx-auto mt-2.5 leading-relaxed">
+          Tap each heart card to open a little reminder of how much you mean to me.
         </p>
 
-        <!-- Dynamic Counter Grid -->
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 w-full max-w-xl mb-10 px-2">
-            <div class="glass-panel p-4 rounded-3xl flex flex-col items-center transform hover:-translate-y-1 transition-transform">
-                <span id="countDays" class="font-cormorant text-3xl sm:text-4xl font-bold text-rose-700">304</span>
-                <span class="text-[10px] sm:text-xs text-rose-900/70 font-semibold uppercase tracking-widest mt-1">Days Passed</span>
-            </div>
-            <div class="glass-panel p-4 rounded-3xl flex flex-col items-center transform hover:-translate-y-1 transition-transform">
-                <span id="countHours" class="font-cormorant text-3xl sm:text-4xl font-bold text-rose-700">7,296</span>
-                <span class="text-[10px] sm:text-xs text-rose-900/70 font-semibold uppercase tracking-widest mt-1">Hours Shared</span>
-            </div>
-            <div class="glass-panel p-4 rounded-3xl flex flex-col items-center transform hover:-translate-y-1 transition-transform">
-                <span id="countMins" class="font-cormorant text-3xl sm:text-4xl font-bold text-rose-700">437,760</span>
-                <span class="text-[10px] sm:text-xs text-rose-900/70 font-semibold uppercase tracking-widest mt-1">Minutes Loved</span>
-            </div>
-            <div class="glass-panel p-4 rounded-3xl flex flex-col items-center transform hover:-translate-y-1 transition-transform">
-                <span class="font-cormorant text-3xl sm:text-4xl font-bold text-rose-700">∞</span>
-                <span class="text-[10px] sm:text-xs text-rose-900/70 font-semibold uppercase tracking-widest mt-1">Memories Left</span>
-            </div>
+        <!-- Interactive Progress Pill -->
+        <div class="mt-5 inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-surface border border-blush-200 shadow-soft text-xs sm:text-sm font-medium text-plum-900">
+          <span class="text-blush-500">♥</span>
+          <span id="heartsProgressText">0 of 7 hearts opened ♡</span>
         </div>
+      </div>
 
-        <div class="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4 w-full sm:w-auto px-4">
-            <a href="#letterSection" class="w-full sm:w-auto px-8 py-3.5 bg-gradient-to-r from-rose-600 via-rose-500 to-pink-500 hover:opacity-95 text-white font-semibold rounded-full shadow-lg shadow-rose-500/25 transition-all transform hover:-translate-y-0.5 active:translate-y-0 flex items-center justify-center space-x-2 text-sm tracking-wide">
-                <span>Unfold My Letter</span>
-                <i class="fa-solid fa-envelope-open-text"></i>
-            </a>
-            <button onclick="triggerHeartShower()" class="w-full sm:w-auto px-8 py-3.5 glass-panel text-rose-700 hover:bg-white/80 font-semibold rounded-full transition-all flex items-center justify-center space-x-2 text-sm border border-rose-300/80">
-                <span>Send Floating Hearts</span>
-                <i class="fa-solid fa-heart text-rose-500 animate-pulse"></i>
-            </button>
-        </div>
+      <!-- Responsive 1-col mobile, 2-col tablet, 3-col desktop grid -->
+      <div id="reasonsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- 7 Heart Cards rendered cleanly via JS -->
+      </div>
     </section>
 
-    <!-- WAX SEAL INTERACTIVE LOVE LETTER SECTION -->
-    <section id="letterSection" class="py-20 px-4 max-w-4xl mx-auto z-10 relative scroll-mt-20">
-        <div class="text-center mb-12">
-            <span class="text-rose-600 font-handwriting text-3xl">From The Bottom Of My Heart</span>
-            <h2 class="font-cormorant text-3xl sm:text-5xl font-bold text-rose-950 mt-1">My 10th Month Letter For You</h2>
-            <div class="w-16 h-1 bg-gradient-to-r from-rose-400 to-pink-400 mx-auto mt-3 rounded-full"></div>
+    <!-- ==========================================================================
+         4. A MESSAGE FOR OUR FUTURE ("Someday, Baby ♡")
+         Smooth gradient from pastel lavender into romantic twilight sunset & starry night
+         ========================================================================== -->
+    <section id="future-section" class="reveal-block relative twilight-horizon text-cream-50 pt-24 pb-20 sm:pt-32 sm:pb-24 px-5 sm:px-8 mt-8 overflow-hidden">
+      <!-- Twinkling Stars Container -->
+      <div id="starField" class="absolute inset-0 pointer-events-none" aria-hidden="true"></div>
+
+      <!-- Gentle Shooting Star -->
+      <div class="shooting-star" aria-hidden="true"></div>
+
+      <!-- Warm Rose-Peach Horizon Glow -->
+      <div class="absolute top-28 left-1/2 -translate-x-1/2 w-[26rem] h-44 bg-blush-400/25 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="relative z-10 max-w-3xl mx-auto text-center">
+        <span class="inline-block text-xs uppercase tracking-[0.22em] text-blush-200 font-semibold mb-2">
+          Looking Forward To Closing The Distance
+        </span>
+
+        <h2 class="font-script text-5xl sm:text-6xl text-cream-50 mb-7 drop-shadow">
+          Someday, Baby ♡
+        </h2>
+
+        <!-- Dreamy Translucent Twilight Card -->
+        <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-7 sm:p-10 md:p-12 shadow-2xl space-y-5 text-left sm:text-center">
+          <p class="font-serif text-xl sm:text-2xl text-cream-50 leading-relaxed">
+            Someday, baby, hindi na natin kailangang magbilang ng araw o tiisin yung layo sa pagitan natin. Darating yung panahon na pwede na kitang makita nang mas madalas—walang pagmamadali, walang countdown, at walang kailangang mag-goodbye sa end ng call.
+          </p>
+
+          <p class="font-serif text-lg sm:text-xl text-lavender-100/95 leading-relaxed">
+            I look forward to finally being able to hug you tightly whenever I miss you, instead of wishing I could reach through the screen. Gusto kong maranasan kasama ka yung pinakasimpleng everyday moments—eating together, walking side by side, laughing in person, and just enjoying each other’s company without worrying about time or distance.
+          </p>
+
+          <p class="font-serif text-lg sm:text-xl text-lavender-100/95 leading-relaxed">
+            Gagawa pa tayo ng napakaraming bagong memories together. Celebrating our 1st anniversary soon, and so many more monthsaries and years ahead—building our future together, one step at a time, hanggang sa tuluyan na tayong magkasama sa iisang lugar.
+          </p>
         </div>
 
-        <div class="relative w-full max-w-lg mx-auto">
-            <!-- Sealed Envelope Card -->
-            <div id="envelopeCard" onclick="toggleLetter()" class="cursor-pointer glass-panel p-8 rounded-3xl text-center shadow-xl hover:shadow-2xl transition-all duration-500 relative group overflow-hidden border border-rose-200">
-                <div class="absolute -right-12 -top-12 w-32 h-32 bg-rose-200/40 rounded-full blur-2xl group-hover:bg-rose-300/50 transition-colors"></div>
-                
-                <!-- Wax Seal Icon Effect -->
-                <div class="w-20 h-20 rounded-full bg-gradient-to-tr from-rose-700 via-rose-600 to-rose-500 text-white mx-auto mb-4 shadow-lg flex items-center justify-center animate-waxPulse border-2 border-rose-300">
-                    <i id="envelopeIcon" class="fa-solid fa-stamp text-2xl"></i>
-                </div>
-                
-                <h3 class="font-cormorant text-2xl font-bold text-rose-950 mb-2">Break The Wax Seal 💌</h3>
-                <p class="text-xs text-rose-600 tracking-wide">Tap to read your personal 10th Monthiversary letter</p>
-            </div>
+        <!-- ==========================================================================
+             5. INTERACTIVE SURPRISE & MEMORABLE FINALE
+             ========================================================================== -->
+        <div class="mt-16 sm:mt-20 max-w-xl mx-auto">
+          <div class="bg-white/10 backdrop-blur-md border border-blush-200/30 rounded-3xl p-7 sm:p-9 text-center shadow-lavenderGlow">
+            <p class="text-xs sm:text-sm text-blush-100 mb-5">
+              I saved one final wish just for you today, Iris...
+            </p>
 
-            <!-- Unfolded Handwritten Letter -->
-            <div id="letterModal" class="hidden glass-panel p-6 sm:p-12 rounded-3xl shadow-2xl mt-6 border border-rose-300/80 relative transition-all duration-500">
-                <button onclick="toggleLetter()" class="absolute top-4 right-4 text-rose-400 hover:text-rose-700 w-9 h-9 rounded-full bg-rose-100/80 flex items-center justify-center transition-colors">
-                    <i class="fa-solid fa-xmark text-base"></i>
+            <!-- Shimmering Tactile Surprise Button -->
+            <button
+              id="lastSurpriseBtn"
+              type="button"
+              class="relative overflow-hidden btn-shimmer inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-gradient-to-r from-blush-400 via-blush-500 to-lavender-500 text-white font-semibold text-base sm:text-lg shadow-glow hover:scale-105 active:scale-95 transition-all duration-300 border border-white/40 cursor-pointer"
+            >
+              <span>One Last Surprise, Baby ♡</span>
+            </button>
+
+            <!-- Smoothly Revealed Final Keepsake Card -->
+            <div
+              id="finalKeepsakeReveal"
+              class="hidden opacity-0 transform translate-y-4 transition-all duration-700 mt-8 pt-7 border-t border-white/20"
+            >
+              <div class="cream-stationery text-plum-900 rounded-2xl p-6 sm:p-8 shadow-stationery border-2 border-blush-200">
+                <span class="inline-block text-[11px] uppercase tracking-[0.2em] text-blush-500 font-semibold mb-2">
+                  My 11th Monthsary Promise
+                </span>
+
+                <p class="font-serif text-lg sm:text-xl text-plum-700 leading-relaxed mb-4">
+                  Thank you for 11 unforgettable months of love, patience, and choosing me every day. No matter where life takes us, my heart belongs with you.
+                </p>
+
+                <p class="font-script text-4xl sm:text-5xl text-blush-700 leading-tight drop-shadow-sm my-3">
+                  I love you, Iris. Always and forever. ♡
+                </p>
+
+                <button
+                  id="sendMoreHeartsBtn"
+                  type="button"
+                  class="mt-4 inline-flex items-center gap-1.5 px-5 py-2 rounded-full bg-blush-100 hover:bg-blush-200 text-blush-700 text-xs sm:text-sm font-medium transition-colors active:scale-95 cursor-pointer"
+                >
+                  <span>Send More Hearts ♡</span>
                 </button>
-
-                <div class="text-left space-y-4 text-gray-700 leading-relaxed font-sans text-sm sm:text-base">
-                    <p class="font-handwriting text-4xl text-rose-700 font-bold mb-4">Happy 10th monthsary, baby kooo! 💖</p>
-                    <p>
-                        Thank you so much for everything, baby. Thank you sa walang sawang pag-unawa, sa mahabang pasensya, at sa pagmamahal mo araw-araw. Sobrang thankful talaga ako na ikaw yung kasama ko sa journey na ’to—walang iba.
-                    </p>
-                    <p>
-                        Alam ko hindi laging madali yung distance natin, at may mga araw talaga na sobrang nakakamiss. Pero higit sa lahat, sobrang saya at proud ako kasi kahit gaano tayo kalayo sa isa’t isa, pinipili pa rin natin ang isa’t isa araw-araw. Solid lang talaga kung paano natin nalalagpasan lahat nang magkasama. 10 months na tayo, baby!
-                    </p>
-                    <p>
-                        Gusto ko lang ipaalala sa’yo na lagi lang akong nandito para sa’yo—sa good days, lalo na sa bad days. I’ll keep supporting you, understanding you, and loving you the best way I know how. Sana marami pa tayong months at years na ma-celebrate together, hanggang sa dumating yung araw na hindi na natin kailangan magpaalam sa isa’t isa at wala nang distance sa pagitan natin.
-                    </p>
-                    <p>
-                        Thank you for choosing me every single day, baby. I love you so, so much, and I’ll always cherish what we have.
-                    </p>
-                    <div class="pt-6 border-t border-rose-200/80 flex justify-between items-end">
-                        <div>
-                            <p class="text-xs text-rose-500 uppercase tracking-widest font-semibold">Forever & Always,</p>
-                            <p class="font-handwriting text-3xl text-rose-800 font-bold mt-1">Happy 10th monthsary, my love! ✨</p>
-                        </div>
-                        <div class="text-4xl text-rose-400/80">
-                            <i class="fa-solid fa-heart"></i>
-                        </div>
-                    </div>
-                </div>
+              </div>
             </div>
+          </div>
         </div>
+      </div>
     </section>
 
-    <!-- 10 REASONS WHY I LOVE YOU (3D Flip Glass Cards) -->
-    <section id="reasonsSection" class="py-20 px-4 max-w-6xl mx-auto z-10 relative scroll-mt-20">
-        <div class="text-center mb-14">
-            <span class="text-rose-600 font-handwriting text-3xl">10 Months = 10 Heartfelt Reasons</span>
-            <h2 class="font-cormorant text-3xl sm:text-5xl font-bold text-rose-950 mt-1">Why I Adore You</h2>
-            <p class="text-xs sm:text-sm text-rose-900/70 mt-2">Tap each card to reveal why you mean the absolute world to me</p>
-            <div class="w-16 h-1 bg-gradient-to-r from-rose-400 to-pink-400 mx-auto mt-3 rounded-full"></div>
-        </div>
-
-        <div id="reasonsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
-            <!-- Javascript dynamic population -->
-        </div>
-    </section>
-
-    <!-- INTERACTIVE LOVE JAR GENERATOR -->
-    <section id="generatorSection" class="py-20 px-4 max-w-2xl mx-auto z-10 relative scroll-mt-20">
-        <div class="glass-panel p-8 sm:p-10 rounded-3xl text-center shadow-xl border border-rose-200">
-            <div class="w-16 h-16 bg-gradient-to-tr from-rose-500 to-pink-400 rounded-2xl flex items-center justify-center text-white mx-auto mb-4 shadow-md rotate-3">
-                <i class="fa-solid fa-jar text-2xl"></i>
-            </div>
-            <h2 class="font-cormorant text-3xl font-bold text-rose-950 mb-2">Our Love Note Jar</h2>
-            <p class="text-xs text-rose-900/70 mb-6">Need a sweet reminder right now? Pick a note from the jar!</p>
-
-            <div id="loveNoteBox" class="min-h-[100px] flex items-center justify-center p-6 bg-white/70 rounded-2xl border border-rose-200/90 mb-6 transition-all shadow-inner">
-                <p id="loveNoteText" class="font-handwriting text-2xl sm:text-3xl text-rose-700 italic">"Tap the button below to pick a note from the jar! ✨"</p>
-            </div>
-
-            <button onclick="generateLoveNote()" class="px-8 py-3.5 bg-gradient-to-r from-rose-600 via-rose-500 to-pink-500 text-white font-semibold rounded-full shadow-lg shadow-rose-500/25 hover:scale-105 active:scale-95 transition-transform flex items-center justify-center space-x-2 mx-auto text-sm">
-                <i class="fa-solid fa-heart"></i>
-                <span>Pull A Sweet Note</span>
-            </button>
-        </div>
-    </section>
-
-    <!-- FOOTER SECTION -->
-    <footer class="py-14 text-center text-rose-950/80 z-10 relative glass-nav mt-12">
-        <div class="max-w-md mx-auto px-4">
-            <p class="font-handwriting text-4xl text-rose-700 font-bold mb-2">I Love You Beyond Words</p>
-            <p class="text-xs text-rose-900/70 mb-4 tracking-wide">Crafted with endless love for our 10th Monthiversary</p>
-            <div class="flex justify-center space-x-3 text-rose-400 text-sm">
-                <i class="fa-solid fa-heart animate-pulse"></i>
-                <span>•</span>
-                <i class="fa-solid fa-sparkles"></i>
-                <span>•</span>
-                <i class="fa-solid fa-heart animate-pulse"></i>
-            </div>
-        </div>
+    <!-- Delicate Closing Footer -->
+    <footer class="bg-lavender-900 text-blush-200/80 text-center py-7 px-4 text-xs border-t border-white/10">
+      <p>11 Months of Loving You • Made with all my heart for Baby Iris ♡</p>
     </footer>
+  </main>
 
-    <!-- SCRIPT LOGIC -->
-    <script>
-        const reasons = [
-            { id: 1, title: "Your Radiant Smile", icon: "fa-smile-beam", desc: "Your smile instantly brightens up even my darkest days. It's my absolute favorite sight in the world." },
-            { id: 2, title: "Your Gentle Heart", icon: "fa-heart", desc: "The way you care for people around you with pure empathy inspires me every single day." },
-            { id: 3, title: "Our Endless Laughs", icon: "fa-face-laugh-squint", desc: "From inside jokes to silly antics, laughing with you is my ultimate stress reliever." },
-            { id: 4, title: "Your Support", icon: "fa-hand-holding-heart", desc: "You are my biggest cheerleader and my safest anchor through every single high and low." },
-            { id: 5, title: "Your Warm Hugs", icon: "fa-hands-holding", desc: "Being wrapped in your arms feels like coming home. Nothing in the world is more comforting." },
-            { id: 6, title: "Your Sweet Voice", icon: "fa-comments", desc: "Hearing your voice at the end of a long day makes everything instantly peaceful and better." },
-            { id: 7, title: "Your Playful Humor", icon: "fa-masks-theater", desc: "You know exactly how to make me laugh and tease me in the sweetest, most adorable ways." },
-            { id: 8, title: "How You Listen", icon: "fa-ear-listen", desc: "You listen with full attention, making me feel so genuinely valued and deeply understood." },
-            { id: 9, title: "Our Shared Dreams", icon: "fa-cloud-moon", desc: "Building our future together and planning big dreams brings me so much happiness and excitement." },
-            { id: 10, title: "Simply Being You", icon: "fa-star", desc: "I love every single quirk, flaw, and detail about you. You are truly my one and only person." }
-        ];
+  <!-- ==========================================================================
+       JAVASCRIPT: INTERACTIONS, AUDIO MUSIC BOX, FLIP CARDS & HEART PARTICLES
+       ========================================================================== -->
+  <script>
+    /* --------------------------------------------------------------------------
+       1. EXACT DATA FOR THE 7 REASONS WHY I LOVE YOU CARDS
+       -------------------------------------------------------------------------- */
+    const reasonsData = [
+      {
+        title: 'Your patience with me',
+        note: 'How you stay calm, gentle, and understanding even on busy or tiring days when we both have a lot going on.'
+      },
+      {
+        title: 'The way you understand me',
+        note: 'How you listen without judgment and somehow always know how to comfort me even from miles away.'
+      },
+      {
+        title: 'Your love and care',
+        note: 'All the little ways you check up on me, remind me to take care of myself, and make me feel genuinely loved every single day.'
+      },
+      {
+        title: 'Your presence in my life',
+        note: 'Even through a screen or a late-night call, just being with you turns an ordinary day into my favorite part of the day.'
+      },
+      {
+        title: 'The way we keep choosing each other',
+        note: "LDR isn't always easy, pero kahit may distance, we never give up on us—we keep choosing each other every single day."
+      },
+      {
+        title: 'The happiness you bring me',
+        note: 'The genuine laughs, soft moments, and kilig you still give me even after 11 months together.'
+      },
+      {
+        title: 'The future I want to build with you',
+        note: "Knowing that every day brings us closer to our 1st anniversary and to the life we're dreaming of together."
+      }
+    ];
 
-        const loveNotes = [
-            "Every day with you is my new favorite day. 🌹",
-            "You are the absolute best decision I ever made! 💖",
-            "If I had a flower for every time I thought of you, I'd walk in a garden forever. 🌸",
-            "Ten months down, a lifetime to go! ✨",
-            "My favorite place in the whole world is right next to you. 🏡",
-            "Thank you for being my peace, my joy, and my lover. 💌",
-            "You make my heart skip a beat every single day. 💓",
-            "I love you more than words could ever describe! ❤️"
-        ];
+    /* --------------------------------------------------------------------------
+       2. RENDER 7 INTERACTIVE HEART CARDS & PROGRESS TRACKER
+       -------------------------------------------------------------------------- */
+    const reasonsGrid = document.getElementById('reasonsGrid');
+    const heartsProgressText = document.getElementById('heartsProgressText');
+    const openedSet = new Set();
 
-        // Render Cards
-        const reasonsGrid = document.getElementById('reasonsGrid');
-        reasons.forEach(item => {
-            const cardHTML = `
-                <div class="perspective-1000 h-52 cursor-pointer group" onclick="flipCard(this)">
-                    <div class="transform-style-3d relative w-full h-full shadow-sm group-hover:shadow-lg rounded-3xl transition-all">
-                        <!-- Front -->
-                        <div class="backface-hidden absolute inset-0 glass-panel rounded-3xl p-4 flex flex-col items-center justify-center text-center border border-rose-200/80">
-                            <div class="w-11 h-11 rounded-2xl bg-rose-100 text-rose-600 flex items-center justify-center mb-3 group-hover:scale-110 transition-transform shadow-sm">
-                                <i class="fa-solid ${item.icon} text-lg"></i>
-                            </div>
-                            <span class="text-[10px] font-bold uppercase tracking-widest text-rose-400">Reason #${item.id}</span>
-                            <h3 class="font-cormorant text-lg font-bold text-rose-950 mt-1">${item.title}</h3>
-                            <span class="text-[11px] text-rose-500 mt-2 flex items-center space-x-1 font-medium">
-                                <span>Tap card</span>
-                                <i class="fa-solid fa-rotate text-[10px]"></i>
-                            </span>
-                        </div>
-                        <!-- Back -->
-                        <div class="backface-hidden rotate-y-180 absolute inset-0 glass-panel-dark rounded-3xl p-5 flex flex-col items-center justify-center text-center text-white">
-                            <h4 class="font-cormorant text-base font-bold text-rose-200 mb-2">${item.title}</h4>
-                            <p class="text-xs text-rose-100 leading-relaxed font-light">${item.desc}</p>
-                        </div>
-                    </div>
-                </div>
-            `;
-            reasonsGrid.innerHTML += cardHTML;
+    reasonsData.forEach((reason, index) => {
+      const card = document.createElement('div');
+      // Center the 7th card cleanly on desktop 3-column grid
+      const isLastOddCard = index === reasonsData.length - 1;
+      card.className = `heart-flip-card h-56 sm:h-60 select-none ${
+        isLastOddCard ? 'sm:col-span-2 lg:col-span-1 lg:col-start-2' : ''
+      }`;
+      card.setAttribute('role', 'button');
+      card.setAttribute('tabindex', '0');
+      card.setAttribute('aria-label', `${reason.title} — tap to open`);
+
+      card.innerHTML = `
+        <div class="heart-flip-inner rounded-3xl shadow-soft hover:shadow-glow transition-shadow duration-300">
+          <!-- Front Face -->
+          <div class="heart-face absolute inset-0 glass-surface rounded-3xl p-6 flex flex-col items-center justify-center text-center border border-white">
+            <div class="w-12 h-12 rounded-full bg-gradient-to-br from-blush-100 to-lavender-100 border border-blush-200/80 flex items-center justify-center text-blush-500 text-xl mb-3 shadow-inner">
+              ♡
+            </div>
+            <span class="text-[11px] uppercase tracking-[0.18em] text-blush-500 font-semibold mb-1.5">
+              Heart #${index + 1}
+            </span>
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-plum-900 leading-snug">
+              ${reason.title}
+            </h3>
+            <span class="mt-3 text-xs text-plum-700/80">
+              Tap to open ♡
+            </span>
+          </div>
+
+          <!-- Back Face -->
+          <div class="heart-face heart-back absolute inset-0 bg-gradient-to-br from-blush-500 to-lavender-500 text-cream-50 rounded-3xl p-6 flex flex-col items-center justify-center text-center border border-blush-200/70">
+            <p class="font-serif text-lg sm:text-[19px] leading-relaxed">
+              “${reason.note}”
+            </p>
+            <span class="mt-3 text-[11px] uppercase tracking-widest text-blush-100">
+              For Baby Iris ♡
+            </span>
+          </div>
+        </div>
+      `;
+
+      const handleCardToggle = (e) => {
+        card.classList.toggle('is-opened');
+        if (!openedSet.has(index)) {
+          openedSet.add(index);
+          heartsProgressText.textContent = `${openedSet.size} of 7 hearts opened ♡`;
+        }
+        if (card.classList.contains('is-opened')) {
+          launchHeartBurst(e, 6);
+        }
+      };
+
+      card.addEventListener('click', handleCardToggle);
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          handleCardToggle(e);
+        }
+      });
+
+      reasonsGrid.appendChild(card);
+    });
+
+    /* --------------------------------------------------------------------------
+       3. LANDING OVERLAY UNLOCK TRANSITION
+       -------------------------------------------------------------------------- */
+    const landingOverlay = document.getElementById('landingOverlay');
+    const openGiftBtn = document.getElementById('openGiftBtn');
+    const mainExperience = document.getElementById('mainExperience');
+
+    openGiftBtn.addEventListener('click', (e) => {
+      launchHeartBurst(e, 20);
+      landingOverlay.style.opacity = '0';
+      landingOverlay.style.transform = 'translateY(-18px) scale(1.03)';
+      landingOverlay.style.pointerEvents = 'none';
+
+      mainExperience.classList.remove('opacity-0');
+
+      setTimeout(() => {
+        landingOverlay.style.display = 'none';
+      }, 950);
+    });
+
+    /* --------------------------------------------------------------------------
+       4. INTERACTIVE WAX SEAL STAMP TO UNSEAL & UNFOLD LOVE LETTER
+       -------------------------------------------------------------------------- */
+    const waxSealBtn = document.getElementById('waxSealBtn');
+    const waxSealStamp = document.getElementById('waxSealStamp');
+    const waxSealHint = document.getElementById('waxSealHint');
+    const letterContent = document.getElementById('letterContent');
+    let isLetterUnsealed = false;
+
+    waxSealBtn.addEventListener('click', (e) => {
+      isLetterUnsealed = !isLetterUnsealed;
+      waxSealBtn.setAttribute('aria-expanded', String(isLetterUnsealed));
+
+      if (isLetterUnsealed) {
+        letterContent.classList.add('is-unsealed');
+        waxSealStamp.classList.add('scale-95', 'opacity-90');
+        waxSealHint.textContent = 'Letter opened with love ♡';
+        launchHeartBurst(e, 14);
+      } else {
+        letterContent.classList.remove('is-unsealed');
+        waxSealStamp.classList.remove('scale-95', 'opacity-90');
+        waxSealHint.textContent = 'Tap the wax seal to open your letter, Baby ♡';
+      }
+    });
+
+    /* --------------------------------------------------------------------------
+       5. GENERATE TWINKLING STARS FOR "SOMEDAY, BABY ♡" SECTION
+       -------------------------------------------------------------------------- */
+    const starField = document.getElementById('starField');
+    for (let i = 0; i < 48; i++) {
+      const star = document.createElement('span');
+      const size = (Math.random() * 2.2 + 1.4).toFixed(1);
+      star.className = 'absolute rounded-full bg-cream-50 twinkle-star';
+      star.style.width = `${size}px`;
+      star.style.height = `${size}px`;
+      star.style.top = `${Math.random() * 100}%`;
+      star.style.left = `${Math.random() * 100}%`;
+      star.style.setProperty('--dur', `${(Math.random() * 3 + 2.4).toFixed(1)}s`);
+      star.style.setProperty('--del', `${(Math.random() * 4).toFixed(1)}s`);
+      starField.appendChild(star);
+    }
+
+    /* --------------------------------------------------------------------------
+       6. INTERACTIVE SURPRISE & KEEPSAKE FINALE
+       -------------------------------------------------------------------------- */
+    const lastSurpriseBtn = document.getElementById('lastSurpriseBtn');
+    const finalKeepsakeReveal = document.getElementById('finalKeepsakeReveal');
+    const sendMoreHeartsBtn = document.getElementById('sendMoreHeartsBtn');
+
+    lastSurpriseBtn.addEventListener('click', (e) => {
+      // Luminous shower of hearts & starlight sparkles across viewport
+      launchViewportShower(38);
+      launchHeartBurst(e, 16);
+
+      if (finalKeepsakeReveal.classList.contains('hidden')) {
+        finalKeepsakeReveal.classList.remove('hidden');
+        requestAnimationFrame(() => {
+          finalKeepsakeReveal.classList.remove('opacity-0', 'translate-y-4');
         });
+      }
+    });
 
-        function flipCard(element) {
-            const innerCard = element.querySelector('.transform-style-3d');
-            innerCard.classList.toggle('rotate-y-180');
+    sendMoreHeartsBtn.addEventListener('click', (e) => {
+      launchViewportShower(32);
+      launchHeartBurst(e, 14);
+    });
+
+    /* --------------------------------------------------------------------------
+       7. WEB AUDIO API: USER-CONTROLLED MUSIC-BOX / PIANO MELODY
+       Never auto-plays; starts/stops cleanly via the top-right pill button.
+       -------------------------------------------------------------------------- */
+    const musicPillBtn = document.getElementById('musicPillBtn');
+    const musicPillText = document.getElementById('musicPillText');
+    const musicIndicatorDot = document.getElementById('musicIndicatorDot');
+
+    let audioContext = null;
+    let isMelodyPlaying = false;
+    let melodyTimer = null;
+    let chordIndex = 0;
+
+    // Gentle, warm music-box / piano chord progression (Cmaj7 -> Am7 -> Fmaj7 -> G6)
+    const gentleChords = [
+      [261.63, 329.63, 392.00, 493.88], // Cmaj7
+      [220.00, 261.63, 329.63, 392.00], // Am7
+      [174.61, 220.00, 261.63, 329.63], // Fmaj7
+      [196.00, 246.94, 293.66, 329.63], // G6
+    ];
+
+    function triggerMusicBoxNote(freq, startTime, duration) {
+      if (!audioContext) return;
+      const osc = audioContext.createOscillator();
+      const harmonic = audioContext.createOscillator();
+      const gain = audioContext.createGain();
+
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(freq, startTime);
+
+      // Subtle octave shimmer for music-box warmth
+      harmonic.type = 'triangle';
+      harmonic.frequency.setValueAtTime(freq * 2, startTime);
+
+      const harmonicGain = audioContext.createGain();
+      harmonicGain.gain.setValueAtTime(0.08, startTime);
+
+      gain.gain.setValueAtTime(0.0001, startTime);
+      gain.gain.exponentialRampToValueAtTime(0.028, startTime + 0.08);
+      gain.gain.exponentialRampToValueAtTime(0.0001, startTime + duration);
+
+      osc.connect(gain);
+      harmonic.connect(harmonicGain);
+      harmonicGain.connect(gain);
+      gain.connect(audioContext.destination);
+
+      osc.start(startTime);
+      harmonic.start(startTime);
+      osc.stop(startTime + duration + 0.05);
+      harmonic.stop(startTime + duration + 0.05);
+    }
+
+    function playGentleArpeggio() {
+      if (!isMelodyPlaying || !audioContext) return;
+      const now = audioContext.currentTime;
+      const chord = gentleChords[chordIndex % gentleChords.length];
+
+      chord.forEach((freq, i) => {
+        triggerMusicBoxNote(freq, now + i * 0.32, 3.2);
+      });
+      chordIndex++;
+    }
+
+    function toggleMelody() {
+      if (isMelodyPlaying) {
+        isMelodyPlaying = false;
+        clearInterval(melodyTimer);
+        melodyTimer = null;
+        musicPillText.textContent = 'Soft Melody ♪';
+        musicPillBtn.setAttribute('aria-pressed', 'false');
+        musicIndicatorDot.classList.remove('bg-blush-500', 'animate-ping');
+        musicIndicatorDot.classList.add('bg-blush-400');
+      } else {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!audioContext) {
+          audioContext = new AudioCtx();
         }
-
-        function toggleLetter() {
-            const letterModal = document.getElementById('letterModal');
-            const envelopeIcon = document.getElementById('envelopeIcon');
-            
-            if (letterModal.classList.contains('hidden')) {
-                letterModal.classList.remove('hidden');
-                envelopeIcon.className = 'fa-solid fa-envelope-open text-2xl';
-                letterModal.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            } else {
-                letterModal.classList.add('hidden');
-                envelopeIcon.className = 'fa-solid fa-stamp text-2xl';
-            }
+        if (audioContext.state === 'suspended') {
+          audioContext.resume();
         }
+        isMelodyPlaying = true;
+        musicPillText.textContent = 'Pause Melody ❚❚';
+        musicPillBtn.setAttribute('aria-pressed', 'true');
+        musicIndicatorDot.classList.remove('bg-blush-400');
+        musicIndicatorDot.classList.add('bg-blush-500', 'animate-ping');
 
-        function generateLoveNote() {
-            const textElement = document.getElementById('loveNoteText');
-            const randomNote = loveNotes[Math.floor(Math.random() * loveNotes.length)];
-            
-            textElement.style.opacity = 0;
-            setTimeout(() => {
-                textElement.innerText = `"${randomNote}"`;
-                textElement.style.opacity = 1;
-            }, 200);
+        playGentleArpeggio();
+        melodyTimer = setInterval(playGentleArpeggio, 3600);
+      }
+    }
 
-            triggerHeartShower(16);
+    musicPillBtn.addEventListener('click', toggleMelody);
+
+    /* --------------------------------------------------------------------------
+       8. SCROLL REVEAL OBSERVER
+       -------------------------------------------------------------------------- */
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+
+    document.querySelectorAll('.reveal-block').forEach((el) => observer.observe(el));
+
+    /* --------------------------------------------------------------------------
+       9. LIGHTWEIGHT CANVAS PARTICLE SYSTEM (Floating Hearts & Starlight Sparkles)
+       -------------------------------------------------------------------------- */
+    const canvas = document.getElementById('ambientCanvas');
+    const ctx = canvas.getContext('2d');
+    let cw = (canvas.width = window.innerWidth);
+    let ch = (canvas.height = window.innerHeight);
+
+    window.addEventListener('resize', () => {
+      cw = canvas.width = window.innerWidth;
+      ch = canvas.height = window.innerHeight;
+    });
+
+    const palette = [
+      'rgba(216, 100, 146, 0.42)',
+      'rgba(232, 144, 179, 0.48)',
+      'rgba(168, 116, 232, 0.38)',
+      'rgba(197, 174, 246, 0.48)',
+      'rgba(255, 251, 247, 0.75)',
+    ];
+
+    class Particle {
+      constructor(x, y, mode = 'ambient') {
+        this.mode = mode; // 'ambient' | 'burst' | 'shower'
+        this.x = x ?? Math.random() * cw;
+        this.y = y ?? (mode === 'shower' ? -20 - Math.random() * 140 : ch + Math.random() * 80);
+        this.isSparkle = Math.random() < 0.28;
+        this.size = mode === 'ambient' ? Math.random() * 6 + 5 : Math.random() * 8 + 6;
+        this.color = palette[Math.floor(Math.random() * palette.length)];
+        this.wobble = Math.random() * Math.PI * 2;
+
+        if (mode === 'burst') {
+          const angle = Math.random() * Math.PI * 2;
+          const speed = Math.random() * 3.2 + 1.2;
+          this.vx = Math.cos(angle) * speed;
+          this.vy = Math.sin(angle) * speed - 1.2;
+          this.alpha = 0.95;
+          this.decay = 0.015;
+        } else if (mode === 'shower') {
+          this.vx = (Math.random() - 0.5) * 1.1;
+          this.vy = Math.random() * 2.1 + 1.4;
+          this.alpha = 0.95;
+          this.decay = 0.0055;
+        } else {
+          this.vx = (Math.random() - 0.5) * 0.35;
+          this.vy = -(Math.random() * 0.55 + 0.3);
+          this.alpha = Math.random() * 0.42 + 0.18;
+          this.decay = 0;
         }
+      }
 
-        // Web Audio Synthesizer (Romantic Ambient Track Simulation)
-        let audioCtx = null;
-        let isPlaying = false;
-        let melodyInterval = null;
+      update() {
+        this.wobble += 0.025;
+        this.x += this.vx + Math.sin(this.wobble) * 0.3;
+        this.y += this.vy;
 
-        function toggleAudio() {
-            const musicIcon = document.getElementById('musicIcon');
-            const soundBars = document.getElementById('soundBars');
-            const musicDisc = document.getElementById('musicDisc');
-
-            if (!isPlaying) {
-                if (!audioCtx) {
-                    audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-                }
-                audioCtx.resume();
-                isPlaying = true;
-                musicIcon.className = 'fa-solid fa-pause';
-                soundBars.classList.remove('opacity-40');
-                musicDisc.classList.add('animate-spin');
-                playRomanticMelody();
-            } else {
-                isPlaying = false;
-                musicIcon.className = 'fa-solid fa-play';
-                soundBars.classList.add('opacity-40');
-                musicDisc.classList.remove('animate-spin');
-                if (melodyInterval) clearInterval(melodyInterval);
-            }
+        if (this.mode !== 'ambient') {
+          this.alpha -= this.decay;
+        } else if (this.y < -25) {
+          this.y = ch + 20;
+          this.x = Math.random() * cw;
         }
+      }
 
-        function playRomanticMelody() {
-            const notes = [261.63, 329.63, 392.00, 523.25, 440.00, 349.23];
-            let noteIdx = 0;
+      draw() {
+        if (this.alpha <= 0) return;
+        ctx.save();
+        ctx.globalAlpha = Math.max(0, this.alpha);
+        ctx.fillStyle = this.color;
+        ctx.translate(this.x, this.y);
 
-            melodyInterval = setInterval(() => {
-                if (!isPlaying || !audioCtx) return;
-                
-                const osc = audioCtx.createOscillator();
-                const gain = audioCtx.createGain();
-
-                osc.type = 'sine';
-                osc.frequency.setValueAtTime(notes[noteIdx], audioCtx.currentTime);
-
-                gain.gain.setValueAtTime(0.04, audioCtx.currentTime);
-                gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 1.8);
-
-                osc.connect(gain);
-                gain.connect(audioCtx.destination);
-
-                osc.start();
-                osc.stop(audioCtx.currentTime + 1.8);
-
-                noteIdx = (noteIdx + 1) % notes.length;
-            }, 1000);
+        if (this.isSparkle) {
+          // 4-point soft starlight sparkle
+          const r = this.size * 0.55;
+          ctx.beginPath();
+          ctx.moveTo(0, -r);
+          ctx.quadraticCurveTo(0, 0, r, 0);
+          ctx.quadraticCurveTo(0, 0, 0, r);
+          ctx.quadraticCurveTo(0, 0, -r, 0);
+          ctx.quadraticCurveTo(0, 0, 0, -r);
+          ctx.fill();
+        } else {
+          // Translucent heart
+          const s = this.size / 15;
+          ctx.scale(s, s);
+          ctx.beginPath();
+          ctx.moveTo(0, 0);
+          ctx.bezierCurveTo(-7, -7, -15, 2, 0, 12);
+          ctx.bezierCurveTo(15, 2, 7, -7, 0, 0);
+          ctx.fill();
         }
+        ctx.restore();
+      }
+    }
 
-        // Background Micro-Hearts Canvas Particle Animation
-        const bgCanvas = document.getElementById('bgCanvas');
-        const bgCtx = bgCanvas.getContext('2d');
-        let bgParticles = [];
+    const activeParticles = [];
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const baseAmbientCount = prefersReducedMotion ? 6 : window.innerWidth < 640 ? 14 : 22;
 
-        function resizeCanvas() {
-            bgCanvas.width = window.innerWidth;
-            bgCanvas.height = window.innerHeight;
-            showerCanvas.width = window.innerWidth;
-            showerCanvas.height = window.innerHeight;
+    for (let i = 0; i < baseAmbientCount; i++) {
+      activeParticles.push(new Particle(Math.random() * cw, Math.random() * ch, 'ambient'));
+    }
+
+    function launchHeartBurst(event, count = 12) {
+      if (prefersReducedMotion) return;
+      let ox = cw / 2;
+      let oy = ch / 2;
+      if (event && typeof event.clientX === 'number' && event.clientX > 0) {
+        ox = event.clientX;
+        oy = event.clientY;
+      }
+      for (let i = 0; i < count; i++) {
+        activeParticles.push(new Particle(ox, oy, 'burst'));
+      }
+    }
+
+    function launchViewportShower(count = 30) {
+      if (prefersReducedMotion) return;
+      for (let i = 0; i < count; i++) {
+        activeParticles.push(new Particle(Math.random() * cw, -15 - Math.random() * 120, 'shower'));
+      }
+    }
+
+    function renderParticles() {
+      ctx.clearRect(0, 0, cw, ch);
+      for (let i = activeParticles.length - 1; i >= 0; i--) {
+        const p = activeParticles[i];
+        p.update();
+        p.draw();
+        if (p.mode !== 'ambient' && p.alpha <= 0) {
+          activeParticles.splice(i, 1);
         }
+      }
+      requestAnimationFrame(renderParticles);
+    }
 
-        class BgParticle {
-            constructor() {
-                this.reset();
-            }
-            reset() {
-                this.x = Math.random() * bgCanvas.width;
-                this.y = bgCanvas.height + Math.random() * 20;
-                this.size = Math.random() * 8 + 4;
-                this.speedY = Math.random() * 0.8 + 0.3;
-                this.opacity = Math.random() * 0.4 + 0.1;
-            }
-            update() {
-                this.y -= this.speedY;
-                if (this.y < -20) this.reset();
-            }
-            draw() {
-                bgCtx.save();
-                bgCtx.globalAlpha = this.opacity;
-                bgCtx.fillStyle = '#f43f5e';
-                bgCtx.font = `${this.size}px FontAwesome`;
-                bgCtx.fillText('♥', this.x, this.y);
-                bgCtx.restore();
-            }
-        }
-
-        function initBgParticles() {
-            bgParticles = [];
-            for (let i = 0; i < 25; i++) {
-                bgParticles.push(new BgParticle());
-            }
-        }
-
-        function animateBg() {
-            bgCtx.clearRect(0, 0, bgCanvas.width, bgCanvas.height);
-            bgParticles.forEach(p => {
-                p.update();
-                p.draw();
-            });
-            requestAnimationFrame(animateBg);
-        }
-
-        // Heart Shower Burst Canvas FX
-        const showerCanvas = document.getElementById('heartShowerCanvas');
-        const showerCtx = showerCanvas.getContext('2d');
-        let showerParticles = [];
-
-        class ShowerHeart {
-            constructor() {
-                this.x = window.innerWidth / 2;
-                this.y = window.innerHeight / 2;
-                this.size = Math.random() * 16 + 10;
-                this.speedX = (Math.random() - 0.5) * 12;
-                this.speedY = (Math.random() - 0.7) * 14;
-                this.gravity = 0.25;
-                this.opacity = 1;
-                this.color = ['#f43f5e', '#fb7185', '#e11d48', '#fda4af'][Math.floor(Math.random() * 4)];
-            }
-            update() {
-                this.x += this.speedX;
-                this.y += this.speedY;
-                this.speedY += this.gravity;
-                this.opacity -= 0.015;
-            }
-            draw() {
-                showerCtx.save();
-                showerCtx.globalAlpha = Math.max(this.opacity, 0);
-                showerCtx.fillStyle = this.color;
-                showerCtx.font = `${this.size}px sans-serif`;
-                showerCtx.fillText('❤️', this.x, this.y);
-                showerCtx.restore();
-            }
-        }
-
-        function triggerHeartShower(count = 35) {
-            for (let i = 0; i < count; i++) {
-                showerParticles.push(new ShowerHeart());
-            }
-        }
-
-        function animateShower() {
-            showerCtx.clearRect(0, 0, showerCanvas.width, showerCanvas.height);
-            showerParticles.forEach((p, index) => {
-                p.update();
-                p.draw();
-                if (p.opacity <= 0) showerParticles.splice(index, 1);
-            });
-            requestAnimationFrame(animateShower);
-        }
-
-        window.onload = function() {
-            resizeCanvas();
-            initBgParticles();
-            animateBg();
-            animateShower();
-            window.addEventListener('resize', resizeCanvas);
-        };
-    </script>
+    window.addEventListener('load', renderParticles);
+  </script>
 </body>
 </html>
